@@ -1,0 +1,17 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+pymysql==1.1.1            # MySQL driver  (used by mysql+pymysql:// URLs)
+cryptography==42.0.8      # required by PyMySQL for caching_sha2_password auth
+
+# ── ML / Computer-vision ──────────────────────────────────────────────────────
+ultralytics==8.2.18
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+
+# ── Dev / optional ────────────────────────────────────────────────────────────
+python-dotenv==1.0.1      # load .env file automatically
